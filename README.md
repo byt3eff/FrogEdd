@@ -7,9 +7,10 @@ A quiz app for Python. It shows you some code, and you guess what it will print.
 Get the latest version from the **Releases** page on the right.
 
 **Windows:**
-1. Download `Frog-Quiz-1.0.0-win-x64.zip`
-2. Extract it to a folder
-3. Double-click `Frog Quiz.exe`
+1. Download `Frog-Quiz-1.0.0-win-x64.exe`
+2. Double-click to run
+
+If Windows shows a warning, click "More info" → "Run anyway".
 
 **Linux:**
 1. Download `Frog-Quiz-1.0.0-linux-x86_64.AppImage`
